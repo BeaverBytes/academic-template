@@ -1,0 +1,618 @@
+[
+  {
+    "id": "demo-turing1950",
+    "type": "article-journal",
+    "title": "Computing machinery and intelligence",
+    "author": [
+      {
+        "family": "Turing",
+        "given": "Alan M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1950
+        ]
+      ]
+    },
+    "container-title": "Mind",
+    "volume": "59",
+    "issue": "236",
+    "page": "433-460",
+    "DOI": "10.1093/mind/LIX.236.433"
+  },
+  {
+    "id": "demo-shannon1948",
+    "type": "article-journal",
+    "title": "A mathematical theory of communication",
+    "author": [
+      {
+        "family": "Shannon",
+        "given": "Claude E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1948
+        ]
+      ]
+    },
+    "container-title": "The Bell System Technical Journal",
+    "volume": "27",
+    "issue": "3",
+    "page": "379-423",
+    "DOI": "10.1002/j.1538-7305.1948.tb01338.x"
+  },
+  {
+    "id": "demo-knuth1984",
+    "type": "article-journal",
+    "title": "Literate programming",
+    "author": [
+      {
+        "family": "Knuth",
+        "given": "Donald E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    },
+    "container-title": "The Computer Journal",
+    "volume": "27",
+    "issue": "2",
+    "page": "97-111",
+    "DOI": "10.1093/comjnl/27.2.97"
+  },
+  {
+    "id": "demo-norman2013",
+    "type": "book",
+    "title": "The design of everyday things",
+    "author": [
+      {
+        "family": "Norman",
+        "given": "Donald A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "edition": "Revised and expanded edition",
+    "publisher": "Basic Books"
+  },
+  {
+    "id": "demo-typstdocs",
+    "type": "webpage",
+    "title": "Documentation",
+    "author": [
+      {
+        "literal": "Typst"
+      }
+    ],
+    "URL": "https://typst.app/docs/"
+  },
+  {
+    "id": "demo-peng2011",
+    "type": "article-journal",
+    "title": "Reproducible research in computational science",
+    "author": [
+      {
+        "family": "Peng",
+        "given": "Roger D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Science",
+    "volume": "334",
+    "issue": "6060",
+    "page": "1226-1227",
+    "DOI": "10.1126/science.1213847"
+  },
+  {
+    "id": "demo-sandve2013",
+    "type": "article-journal",
+    "title": "Ten simple rules for reproducible computational research",
+    "author": [
+      {
+        "family": "Sandve",
+        "given": "Geir Kjetil"
+      },
+      {
+        "family": "Nekrutenko",
+        "given": "Anton"
+      },
+      {
+        "family": "Taylor",
+        "given": "James"
+      },
+      {
+        "family": "Hovig",
+        "given": "Eivind"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "PLOS Computational Biology",
+    "volume": "9",
+    "issue": "10",
+    "number": "e1003285",
+    "DOI": "10.1371/journal.pcbi.1003285"
+  },
+  {
+    "id": "demo-wilkinson2016",
+    "type": "article-journal",
+    "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+    "author": [
+      {
+        "family": "Wilkinson",
+        "given": "Mark D."
+      },
+      {
+        "family": "Dumontier",
+        "given": "Michel"
+      },
+      {
+        "family": "Aalbersberg",
+        "given": "I. Jsbrand Jan"
+      },
+      {
+        "family": "Appleton",
+        "given": "Gabrielle"
+      },
+      {
+        "family": "Axton",
+        "given": "Myles"
+      },
+      {
+        "family": "Baak",
+        "given": "Arie"
+      },
+      {
+        "family": "Blomberg",
+        "given": "Niklas"
+      },
+      {
+        "family": "Boiten",
+        "given": "Jan-Willem"
+      },
+      {
+        "family": "Bonino da Silva Santos",
+        "given": "Luiz"
+      },
+      {
+        "family": "Bourne",
+        "given": "Philip E."
+      },
+      {
+        "family": "Bouwman",
+        "given": "Jildau"
+      },
+      {
+        "family": "Brookes",
+        "given": "Anthony J."
+      },
+      {
+        "family": "Clark",
+        "given": "Tim"
+      },
+      {
+        "family": "Crosas",
+        "given": "Mercè"
+      },
+      {
+        "family": "Dillo",
+        "given": "Ingrid"
+      },
+      {
+        "family": "Dumon",
+        "given": "Olivier"
+      },
+      {
+        "family": "Edmunds",
+        "given": "Scott"
+      },
+      {
+        "family": "Evelo",
+        "given": "Chris T."
+      },
+      {
+        "family": "Finkers",
+        "given": "Richard"
+      },
+      {
+        "family": "Gonzalez-Beltran",
+        "given": "Alejandra"
+      },
+      {
+        "family": "Gray",
+        "given": "Alasdair J. G."
+      },
+      {
+        "family": "Groth",
+        "given": "Paul"
+      },
+      {
+        "family": "Goble",
+        "given": "Carole"
+      },
+      {
+        "family": "Grethe",
+        "given": "Jeffrey S."
+      },
+      {
+        "family": "Heringa",
+        "given": "Jaap"
+      },
+      {
+        "family": "'t Hoen",
+        "given": "Peter A. C."
+      },
+      {
+        "family": "Hooft",
+        "given": "Rob"
+      },
+      {
+        "family": "Kuhn",
+        "given": "Tobias"
+      },
+      {
+        "family": "Kok",
+        "given": "Ruben"
+      },
+      {
+        "family": "Kok",
+        "given": "Joost"
+      },
+      {
+        "family": "Lusher",
+        "given": "Scott J."
+      },
+      {
+        "family": "Martone",
+        "given": "Maryann E."
+      },
+      {
+        "family": "Mons",
+        "given": "Albert"
+      },
+      {
+        "family": "Packer",
+        "given": "Abel L."
+      },
+      {
+        "family": "Persson",
+        "given": "Bengt"
+      },
+      {
+        "family": "Rocca-Serra",
+        "given": "Philippe"
+      },
+      {
+        "family": "Roos",
+        "given": "Marco"
+      },
+      {
+        "family": "van Schaik",
+        "given": "Rene"
+      },
+      {
+        "family": "Sansone",
+        "given": "Susanna-Assunta"
+      },
+      {
+        "family": "Schultes",
+        "given": "Erik"
+      },
+      {
+        "family": "Sengstag",
+        "given": "Thierry"
+      },
+      {
+        "family": "Slater",
+        "given": "Ted"
+      },
+      {
+        "family": "Strawn",
+        "given": "George"
+      },
+      {
+        "family": "Swertz",
+        "given": "Morris A."
+      },
+      {
+        "family": "Thompson",
+        "given": "Mark"
+      },
+      {
+        "family": "van der Lei",
+        "given": "Johan"
+      },
+      {
+        "family": "van Mulligen",
+        "given": "Erik"
+      },
+      {
+        "family": "Velterop",
+        "given": "Jan"
+      },
+      {
+        "family": "Waagmeester",
+        "given": "Andra"
+      },
+      {
+        "family": "Wittenburg",
+        "given": "Peter"
+      },
+      {
+        "family": "Wolstencroft",
+        "given": "Katherine"
+      },
+      {
+        "family": "Zhao",
+        "given": "Jun"
+      },
+      {
+        "family": "Mons",
+        "given": "Barend"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Scientific Data",
+    "volume": "3",
+    "number": "160018",
+    "DOI": "10.1038/sdata.2016.18"
+  },
+  {
+    "id": "demo-wickham2014",
+    "type": "article-journal",
+    "title": "Tidy data",
+    "author": [
+      {
+        "family": "Wickham",
+        "given": "Hadley"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Journal of Statistical Software",
+    "volume": "59",
+    "issue": "10",
+    "page": "1-23",
+    "DOI": "10.18637/jss.v059.i10"
+  },
+  {
+    "id": "demo-xie2018",
+    "type": "book",
+    "title": "R Markdown: The definitive guide",
+    "author": [
+      {
+        "family": "Xie",
+        "given": "Yihui"
+      },
+      {
+        "family": "Allaire",
+        "given": "J. J."
+      },
+      {
+        "family": "Grolemund",
+        "given": "Garrett"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "edition": "1",
+    "publisher": "CRC Press",
+    "URL": "https://bookdown.org/yihui/rmarkdown/"
+  },
+  {
+    "id": "demo-xie2014",
+    "type": "chapter",
+    "title": "knitr: A comprehensive tool for reproducible research in R",
+    "author": [
+      {
+        "family": "Xie",
+        "given": "Yihui"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Stodden",
+        "given": "Victoria"
+      },
+      {
+        "family": "Leisch",
+        "given": "Friedrich"
+      },
+      {
+        "family": "Peng",
+        "given": "Roger D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Implementing Reproducible Research",
+    "publisher": "CRC Press"
+  },
+  {
+    "id": "demo-kluyver2016",
+    "type": "paper-conference",
+    "title": "Jupyter Notebooks – a publishing format for reproducible computational workflows",
+    "author": [
+      {
+        "family": "Kluyver",
+        "given": "Thomas"
+      },
+      {
+        "family": "Ragan-Kelley",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Pérez",
+        "given": "Fernando"
+      },
+      {
+        "family": "Granger",
+        "given": "Brian"
+      },
+      {
+        "family": "Bussonnier",
+        "given": "Matthias"
+      },
+      {
+        "family": "Frederic",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Kelley",
+        "given": "Kyle"
+      },
+      {
+        "family": "Hamrick",
+        "given": "Jessica"
+      },
+      {
+        "family": "Grout",
+        "given": "Jason"
+      },
+      {
+        "family": "Corlay",
+        "given": "Sylvain"
+      },
+      {
+        "family": "Ivanov",
+        "given": "Paul"
+      },
+      {
+        "family": "Avila",
+        "given": "Damián"
+      },
+      {
+        "family": "Abdalla",
+        "given": "Safia"
+      },
+      {
+        "family": "Willing",
+        "given": "Carol"
+      },
+      {
+        "literal": "Jupyter development team"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Loizides",
+        "given": "Fernando"
+      },
+      {
+        "family": "Schmidt",
+        "given": "Birgit"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Positioning and Power in Academic Publishing: Players, Agents and Agendas",
+    "page": "87-90",
+    "publisher": "IOS Press",
+    "DOI": "10.3233/978-1-61499-649-1-87"
+  },
+  {
+    "id": "demo-w3c2013",
+    "type": "report",
+    "title": "PROV-O: The PROV Ontology",
+    "author": [
+      {
+        "literal": "World Wide Web Consortium"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Lebo",
+        "given": "Timothy"
+      },
+      {
+        "family": "Sahoo",
+        "given": "Satya"
+      },
+      {
+        "family": "McGuinness",
+        "given": "Deborah"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          4,
+          30
+        ]
+      ]
+    },
+    "publisher": "World Wide Web Consortium",
+    "URL": "https://www.w3.org/TR/prov-o/"
+  },
+  {
+    "id": "demo-userguide2026",
+    "type": "report",
+    "title": "Academic Template - User Guide",
+    "author": [
+      {
+        "literal": "Academic Template Project"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "genre": "Project documentation, version 0.5",
+    "publisher": "Academic Template Project",
+    "language": "en"
+  }
+]

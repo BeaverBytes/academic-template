@@ -1,0 +1,232 @@
+# Hayagriva records corresponding to the same source set in references.json and references.bib.
+demo-turing1950:
+  type: article
+  title: Computing machinery and intelligence
+  author: Turing, Alan M.
+  date: '1950'
+  page-range: 433-460
+  serial-number:
+    doi: 10.1093/mind/LIX.236.433
+  parent:
+    type: periodical
+    title: Mind
+    volume: '59'
+    issue: '236'
+demo-shannon1948:
+  type: article
+  title: A mathematical theory of communication
+  author: Shannon, Claude E.
+  date: '1948'
+  page-range: 379-423
+  serial-number:
+    doi: 10.1002/j.1538-7305.1948.tb01338.x
+  parent:
+    type: periodical
+    title: The Bell System Technical Journal
+    volume: '27'
+    issue: '3'
+demo-knuth1984:
+  type: article
+  title: Literate programming
+  author: Knuth, Donald E.
+  date: '1984'
+  page-range: 97-111
+  serial-number:
+    doi: 10.1093/comjnl/27.2.97
+  parent:
+    type: periodical
+    title: The Computer Journal
+    volume: '27'
+    issue: '2'
+demo-norman2013:
+  type: book
+  title: The design of everyday things
+  author: Norman, Donald A.
+  date: '2013'
+  edition: Revised and expanded edition
+  publisher: Basic Books
+demo-typstdocs:
+  type: web
+  title: Documentation
+  author: Typst
+  url: https://typst.app/docs/
+demo-peng2011:
+  type: article
+  title: Reproducible research in computational science
+  author: Peng, Roger D.
+  date: '2011'
+  page-range: 1226-1227
+  serial-number:
+    doi: 10.1126/science.1213847
+  parent:
+    type: periodical
+    title: Science
+    volume: '334'
+    issue: '6060'
+demo-sandve2013:
+  type: article
+  title: Ten simple rules for reproducible computational research
+  author:
+  - Sandve, Geir Kjetil
+  - Nekrutenko, Anton
+  - Taylor, James
+  - Hovig, Eivind
+  date: '2013'
+  serial-number:
+    doi: 10.1371/journal.pcbi.1003285
+    serial: e1003285
+  parent:
+    type: periodical
+    title: PLOS Computational Biology
+    volume: '9'
+    issue: '10'
+demo-wilkinson2016:
+  type: article
+  title: The FAIR Guiding Principles for scientific data management and stewardship
+  author:
+  - Wilkinson, Mark D.
+  - Dumontier, Michel
+  - Aalbersberg, I. Jsbrand Jan
+  - Appleton, Gabrielle
+  - Axton, Myles
+  - Baak, Arie
+  - Blomberg, Niklas
+  - Boiten, Jan-Willem
+  - Bonino da Silva Santos, Luiz
+  - Bourne, Philip E.
+  - Bouwman, Jildau
+  - Brookes, Anthony J.
+  - Clark, Tim
+  - Crosas, Mercè
+  - Dillo, Ingrid
+  - Dumon, Olivier
+  - Edmunds, Scott
+  - Evelo, Chris T.
+  - Finkers, Richard
+  - Gonzalez-Beltran, Alejandra
+  - Gray, Alasdair J. G.
+  - Groth, Paul
+  - Goble, Carole
+  - Grethe, Jeffrey S.
+  - Heringa, Jaap
+  - '''t Hoen, Peter A. C.'
+  - Hooft, Rob
+  - Kuhn, Tobias
+  - Kok, Ruben
+  - Kok, Joost
+  - Lusher, Scott J.
+  - Martone, Maryann E.
+  - Mons, Albert
+  - Packer, Abel L.
+  - Persson, Bengt
+  - Rocca-Serra, Philippe
+  - Roos, Marco
+  - van Schaik, Rene
+  - Sansone, Susanna-Assunta
+  - Schultes, Erik
+  - Sengstag, Thierry
+  - Slater, Ted
+  - Strawn, George
+  - Swertz, Morris A.
+  - Thompson, Mark
+  - van der Lei, Johan
+  - van Mulligen, Erik
+  - Velterop, Jan
+  - Waagmeester, Andra
+  - Wittenburg, Peter
+  - Wolstencroft, Katherine
+  - Zhao, Jun
+  - Mons, Barend
+  date: '2016'
+  serial-number:
+    doi: 10.1038/sdata.2016.18
+    serial: '160018'
+  parent:
+    type: periodical
+    title: Scientific Data
+    volume: '3'
+demo-wickham2014:
+  type: article
+  title: Tidy data
+  author: Wickham, Hadley
+  date: '2014'
+  page-range: 1-23
+  serial-number:
+    doi: 10.18637/jss.v059.i10
+  parent:
+    type: periodical
+    title: Journal of Statistical Software
+    volume: '59'
+    issue: '10'
+demo-xie2018:
+  type: book
+  title: 'R Markdown: The definitive guide'
+  author:
+  - Xie, Yihui
+  - Allaire, J. J.
+  - Grolemund, Garrett
+  date: '2018'
+  edition: '1'
+  publisher: CRC Press
+  url: https://bookdown.org/yihui/rmarkdown/
+demo-xie2014:
+  type: chapter
+  title: 'knitr: A comprehensive tool for reproducible research in R'
+  author: Xie, Yihui
+  date: '2014'
+  parent:
+    type: book
+    title: Implementing Reproducible Research
+    publisher: CRC Press
+    editor:
+    - Stodden, Victoria
+    - Leisch, Friedrich
+    - Peng, Roger D.
+demo-kluyver2016:
+  type: chapter
+  title: Jupyter Notebooks – a publishing format for reproducible computational workflows
+  author:
+  - Kluyver, Thomas
+  - Ragan-Kelley, Benjamin
+  - Pérez, Fernando
+  - Granger, Brian
+  - Bussonnier, Matthias
+  - Frederic, Jonathan
+  - Kelley, Kyle
+  - Hamrick, Jessica
+  - Grout, Jason
+  - Corlay, Sylvain
+  - Ivanov, Paul
+  - Avila, Damián
+  - Abdalla, Safia
+  - Willing, Carol
+  - Jupyter development team
+  date: '2016'
+  page-range: 87-90
+  serial-number:
+    doi: 10.3233/978-1-61499-649-1-87
+  parent:
+    type: proceedings
+    title: 'Positioning and Power in Academic Publishing: Players, Agents and Agendas'
+    publisher: IOS Press
+    editor:
+    - Loizides, Fernando
+    - Schmidt, Birgit
+demo-w3c2013:
+  type: report
+  title: 'PROV-O: The PROV Ontology'
+  author: World Wide Web Consortium
+  editor:
+  - Lebo, Timothy
+  - Sahoo, Satya
+  - McGuinness, Deborah
+  date: '2013-04-30'
+  publisher: World Wide Web Consortium
+  url: https://www.w3.org/TR/prov-o/
+
+demo-userguide2026:
+  type: report
+  title: Academic Template - User Guide
+  author: Academic Template Project
+  date: '2026'
+  publisher: Academic Template Project
