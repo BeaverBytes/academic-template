@@ -1,0 +1,10 @@
+[package]
+name = "iu-academic-template"
+version = "1.0.0"
+entrypoint = "template/lib.typ"
+compiler = "0.15.0"
+description = "A modular Typst template for academic writing."
+
+[template]
+path = "starter"
+entrypoint = "main.typ"
