@@ -14,17 +14,11 @@
 #let config = (
 
   // ==========================================================
-  // GENERAL
-  // ==========================================================
-
-  // English demo. The submission date is fixed for reproducible output.
-  // Document language: "de" or "en".
-  language: "en",
-
-
-  // ==========================================================
   // FORMATTING
   // ==========================================================
+
+  // Document language: "de" or "en".
+  language: "en",
 
   formatting: (
 
@@ -64,12 +58,11 @@
     // Figure/table modes: "none", "per-appendix", "continuous".
     appendices-numbering: (
       numbering: "A1",
-      figures: "continuous",
-      tables: "continuous",
+      figures: "per-appendix",
+      tables: "per-appendix",
     ),
 
   ),
-
 
   // ==========================================================
   // TITLE PAGE

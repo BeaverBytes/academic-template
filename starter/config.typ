@@ -14,16 +14,11 @@
 #let config = (
 
   // ==========================================================
-  // GENERAL
+  // FORMATTING
   // ==========================================================
 
   // Document language: "de" or "en".
   language: "de",
-
-
-  // ==========================================================
-  // FORMATTING
-  // ==========================================================
 
   formatting: (
 
@@ -66,12 +61,11 @@
     // Figure/table modes: "none", "per-appendix", "continuous".
     appendices-numbering: (
       numbering: "A1",
-      figures: "continuous",
-      tables: "continuous",
+      figures: "per-appendix",
+      tables: "per-appendix",
     ),
 
   ),
-
 
   // ==========================================================
   // TITLE PAGE
@@ -109,7 +103,6 @@
     logo: none,
 
   ),
-
 
   // ==========================================================
   // DIRECTORIES

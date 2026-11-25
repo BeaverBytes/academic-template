@@ -181,6 +181,14 @@ Published packages are versioned: a paper keeps using the `@preview` version spe
 
 For local development, first update your source repository (e.g. using `git pull`, or by downloading the latest ZIP), then rerun `install.sh` or `install.ps1` to update the **locally installed version**. Only projects importing that same `@local` package version in their `project.typ` file will use the updated template code when recompiled; projects importing other versions remain unaffected. Existing project files, including `project.typ`, are **not** overwritten.
 
-Bundled third-party components may have separate license terms; see [Citrus's license](vendor/citrus/LICENSE). The template's own license is provided in the release's `LICENSE` file and package metadata.
-
 **Before submitting a paper:** Verify its formatting and citations against the currently applicable IU requirements and your course-specific instructions. The template is an aid, not a compliance guarantee.
+
+## Licensing
+
+The project's original code and documentation are provided under the [MIT License](LICENSE), with these exceptions:
+
+- The starter files in [`starter/`](starter/) are licensed under [MIT No Attribution (MIT-0)](starter/LICENSE). This license is included in each generated project. The original template-library code remains MIT-licensed.
+- The bundled [Citrus library](vendor/citrus/) retains its own [MIT license](vendor/citrus/LICENSE).
+- The citation styles [`apa.csl`](template/styles/apa.csl) and [`iu-citrus.csl`](template/styles/iu-citrus.csl) retain their **CC BY-SA 3.0** license terms, as stated in the respective files.
+
+Using the template to produce a paper does not, by itself, require crediting BeaverBytes in the resulting PDF. The licenses still apply if you redistribute the licensed source files.

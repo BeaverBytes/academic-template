@@ -2,7 +2,7 @@
 
 **Sprache:** [English](README.md) | **Deutsch**
 
-Dieses Projekt wurde mit **Academic Template** erstellt, einer [Typst](https://typst.app/)-Vorlage, die für die Formatierungs- und Zitiervorgaben der **IU Internationalen Hochschule** vorkonfiguriert ist. Über `config.typ` kannst du die Einstellungen an andere Anforderungen anpassen.
+Dieses Projekt verwendet **Academic Template**, eine [Typst](https://typst.app/)-Vorlage, die für die Formatierungs- und Zitiervorgaben der **IU Internationalen Hochschule** vorkonfiguriert ist. Über `config.typ` kannst du die Einstellungen an andere Anforderungen anpassen.
 
 > **Inoffizielles Projekt.** Dieses Template wurde unabhängig entwickelt und wird weder von der IU Internationalen Hochschule herausgegeben noch von ihr unterstützt oder gepflegt. Prüfe vor der Abgabe die aktuellen Vorgaben für deinen Kurs und deine Prüfungsleistung.
 
@@ -56,8 +56,14 @@ Die mitgelieferten Literaturdateien enthalten Beispiele, werden aber **nicht aut
 
 ## Dokumentation und Beispiele
 
-Informationen zur Installation und zu Updates findest du in der README des Hauptrepositories ([English](https://github.com/BeaverBytes/academic-template/blob/main/README.md) | [Deutsch](https://github.com/BeaverBytes/academic-template/blob/main/README.de.md)). Eine ausführliche Anleitung zur Verwendung des Templates bietet der User Guide ([English](https://github.com/BeaverBytes/academic-template/blob/main/docs/user-guide.pdf) | [Deutsch](https://github.com/BeaverBytes/academic-template/blob/main/docs/user-guide.de.pdf)). Informationen zu Literaturformaten, Zitiermethoden und Literaturverzeichnissen findest du im Bibliography Guide ([English](https://github.com/BeaverBytes/academic-template/blob/main/docs/bibliography-guide.pdf) | [Deutsch](https://github.com/BeaverBytes/academic-template/blob/main/docs/bibliography-guide.de.pdf)).
+- Informationen zur Installation und zu Updates findest du in der README des Hauptrepositories ([English](https://github.com/BeaverBytes/academic-template/blob/main/README.md) | [Deutsch](https://github.com/BeaverBytes/academic-template/blob/main/README.de.md)).
+- Eine ausführliche Anleitung zur Verwendung des Templates bietet der User Guide ([English](https://github.com/BeaverBytes/academic-template/blob/main/docs/user-guide.pdf) | [Deutsch](https://github.com/BeaverBytes/academic-template/blob/main/docs/user-guide.de.pdf)).
+- Informationen zu Literaturformaten, Zitiermethoden und Literaturverzeichnissen findest du im Bibliography Guide ([English](https://github.com/BeaverBytes/academic-template/blob/main/docs/bibliography-guide.pdf) | [Deutsch](https://github.com/BeaverBytes/academic-template/blob/main/docs/bibliography-guide.de.pdf)).
 
-Im [Demo-Projekt](https://github.com/BeaverBytes/academic-template/tree/main/demo) kannst du die Funktionen des Templates kennenlernen und sehen, wie ein fertig formatiertes Dokument aussehen kann.
+- Im [Demo-Projekt](https://github.com/BeaverBytes/academic-template/tree/main/demo) kannst du die Funktionen des Templates kennenlernen und sehen, wie ein fertig formatiertes Dokument aussehen kann.
 
 **Vor der Abgabe:** Ersetze die Beispieltexte und Literaturangaben, überprüfe die Angaben zu deiner Arbeit und gleiche Formatierung und Zitate mit den aktuellen kurs- und prüfungsspezifischen Vorgaben ab. Das Template garantiert nicht die Einhaltung aller Anforderungen.
+
+## Lizenz
+
+Die Dateien dieser Projektvorlage stehen unter [MIT No Attribution (MIT-0)](LICENSE). Für die separat installierte Template-Bibliothek und ihre eingebundenen Drittanbieterkomponenten gelten eigene Lizenzen. Allein durch die Verwendung des Templates entsteht keine Pflicht, BeaverBytes in der wissenschaftlichen Arbeit zu nennen.

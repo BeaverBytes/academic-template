@@ -95,22 +95,18 @@ specifies the cited passage, as in
 in one citation: #multicite("demo-peng2011", "demo-sandve2013").
 
 Short direct quotations remain in the paragraph. The template guide states:
-“Only the consulted secondary source is registered in the bibliography.”
+“Only the consulted source appears in the bibliography.”
 #cite(<demo-userguide2026>, supplement: locator("section", "Secondary citations"))
 
 Longer verbatim passages are set apart. The same guide specifies which
 citation helpers are tied to a particular engine:
 
 #block-quote[
-  The template’s `narrative-cite()`, `secondary-cite()`, and
-  `cite-same-author()` helpers require Citrus + CSL-JSON. The Citrus
-  utilities `multicite()`, `nocite()`, and `locator()` should also be used
-  in Citrus mode, not as substitutes for native-engine features. The
-  default starter `references.json` contains `turing1950`, `norman2013`,
+  The helpers `narrative-cite()`, `secondary-cite()`, and
+  `cite-same-author()` require *Citrus + CSL-JSON*. The Citrus utilities
+  `multicite()`, `nocite()`, and `locator()` are not supported by the
+  native engine. The starter database contains `turing1950`, `norman2013`,
   and `typst-docs`.
-
-  The starter `content.typ` already imports `project.typ` once at the
-  top; the examples below are body snippets and do not repeat that import.
   #cite(<demo-userguide2026>, supplement: locator("section", "Advanced citation helpers: requirements"))
 ]
 
@@ -174,7 +170,7 @@ Related approaches to reproducible documents are described by
   table(
     columns: (2.35cm, 2.5cm, 4.85cm),
     inset: 5pt,
-    [*Bibliography data*], [*Citation engine*], [*Scope*],
+    [*Format*], [*Engine*], [*Scope*],
     [CSL-JSON], [Citrus], [Extended citation helpers],
     [BibLaTeX], [Citrus], [Supported standard citations],
     [Hayagriva YAML], [Native Typst], [Native citation workflow],
@@ -182,7 +178,7 @@ Related approaches to reproducible documents are described by
   ),
   [Bibliography formats and citation engines],
   border-style: "horizontal",
-  source: [Template user guide, section "Citations and bibliography"; configuration support must be verified against the installed template version.],
+  source: [Academic Template Project (2026), section "Citations and bibliography".],
   label: <demo-tab-engines>,
 )
 

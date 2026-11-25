@@ -227,6 +227,8 @@ demo-w3c2013:
 demo-userguide2026:
   type: report
   title: Academic Template - User Guide
-  author: Academic Template Project
+  author: BeaverBytes
   date: '2026'
-  publisher: Academic Template Project
+  publisher: BeaverBytes
+  note: 'User guide, version 1.0.0'
+  url: https://github.com/BeaverBytes/academic-template/blob/v1.0.0/docs/user-guide.pdf

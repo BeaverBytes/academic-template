@@ -182,6 +182,14 @@ Veröffentlichte Pakete sind versioniert: Eine Arbeit verwendet weiterhin die in
 
 Für die lokale Entwicklung aktualisierst du zunächst das Quellrepository (z. B. mit `git pull` oder durch Herunterladen der neuesten ZIP-Datei) und führst anschließend `install.sh` oder `install.ps1` erneut aus, um die **lokal installierte Version** zu aktualisieren. Nur Projekte, die in ihrer `project.typ` dieselbe `@local`-Paketversion importieren, verwenden beim erneuten Kompilieren den aktualisierten Template-Code. Projekte mit anderen Versionen bleiben unverändert. Bestehende Projektdateien, einschließlich `project.typ`, werden **nicht** überschrieben.
 
-Für eingebundene Drittanbieterkomponenten können eigene Lizenzbedingungen gelten; siehe die [Citrus-Lizenz](vendor/citrus/LICENSE). Die Lizenz des Templates selbst ist in der `LICENSE`-Datei und den Paketmetadaten der Veröffentlichung angegeben.
-
 **Vor der Abgabe einer Arbeit:** Prüfe ihre Formatierung und Zitation anhand der aktuell geltenden IU-Vorgaben sowie der spezifischen Anweisungen deines Kurses. Das Template dient als Hilfsmittel und garantiert keine vollständige Einhaltung aller Vorgaben.
+
+## Lizenzen
+
+Der eigene Projektcode und die Dokumentation stehen unter der [MIT-Lizenz](LICENSE). Davon ausgenommen sind folgende Bestandteile:
+
+- Die Dateien in [`starter/`](starter/) stehen unter [MIT No Attribution (MIT-0)](starter/LICENSE). Diese Lizenz wird in jedes neu erzeugte Projekt mitkopiert. Für den selbst entwickelten Bibliothekscode gilt weiterhin MIT.
+- Die eingebundene [Citrus-Bibliothek](vendor/citrus/) behält ihre eigene [MIT-Lizenz](vendor/citrus/LICENSE).
+- Für die Zitierstile [`apa.csl`](template/styles/apa.csl) und [`iu-citrus.csl`](template/styles/iu-citrus.csl) gelten weiterhin die in den Dateien angegebenen Lizenzbedingungen **CC BY-SA 3.0**.
+
+Wer mit dem Template eine wissenschaftliche Arbeit erstellt, muss BeaverBytes deswegen nicht in der fertigen PDF nennen. Bei der Weiterverbreitung der lizenzierten Quelldateien sind die jeweiligen Lizenzbedingungen jedoch zu beachten.

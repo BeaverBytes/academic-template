@@ -601,18 +601,17 @@
     "title": "Academic Template - User Guide",
     "author": [
       {
-        "literal": "Academic Template Project"
+        "literal": "BeaverBytes"
       }
     ],
     "issued": {
       "date-parts": [
-        [
-          2026
-        ]
+        [2026]
       ]
     },
-    "genre": "Project documentation, version 0.5",
-    "publisher": "Academic Template Project",
+    "genre": "User guide, version 1.0.0",
+    "publisher": "BeaverBytes",
+    "URL": "https://github.com/BeaverBytes/academic-template/blob/v1.0.0/docs/user-guide.pdf",
     "language": "en"
   }
 ]

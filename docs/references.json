@@ -1,0 +1,102 @@
+[
+  {
+    "id": "demo-turing1950",
+    "type": "article-journal",
+    "title": "Computing machinery and intelligence",
+    "author": [
+      {
+        "family": "Turing",
+        "given": "Alan M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1950
+        ]
+      ]
+    },
+    "container-title": "Mind",
+    "volume": "59",
+    "issue": "236",
+    "page": "433-460",
+    "DOI": "10.1093/mind/LIX.236.433"
+  },
+  {
+    "id": "demo-norman2013",
+    "type": "book",
+    "title": "The design of everyday things",
+    "author": [
+      {
+        "family": "Norman",
+        "given": "Donald A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "edition": "Revised and expanded edition",
+    "publisher": "Basic Books"
+  },
+  {
+    "id": "iuReed2019",
+    "type": "book",
+    "title": "Methods for data analysis",
+    "author": [
+      {
+        "family": "Reed",
+        "given": "Emma"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "publisher": "Example Press"
+  },
+  {
+    "id": "iuReed2021A",
+    "type": "book",
+    "title": "Applied research methods",
+    "author": [
+      {
+        "family": "Reed",
+        "given": "Emma"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "publisher": "Example Press"
+  },
+  {
+    "id": "iuReed2021B",
+    "type": "book",
+    "title": "Computational research methods",
+    "author": [
+      {
+        "family": "Reed",
+        "given": "Emma"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "publisher": "Example Press"
+  }
+]
