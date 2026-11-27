@@ -54,45 +54,7 @@ typst --version
 
 For additional installation methods, see the [official Typst installation instructions](https://typst.app/open-source/).
 
-## Quick start with Typst Universe (recommended)
-
-**In the Typst web app (without installation):** Open the [Typst web app](https://typst.app/), sign in, select **Start from template**, search for **iu-academic-template**, and create a project. Edit the project in your browser, view the live preview, and export the finished PDF.
-
-**With the local Typst CLI:** Once Typst is installed, create a paper using the published template:
-
-```bash
-typst init @preview/iu-academic-template:1.0.0 my-paper
-cd my-paper
-```
-
-Typst downloads the published package automatically. Open the new project folder in your editor. In either workflow:
-
-1. Enter your paper details and customize the formatting in `config.typ`.
-2. Write your chapters and main content in `content.typ`.
-3. Add or update sources in `references.json` (or use `references.bib` or `references.yaml` with the appropriate configuration).
-4. Optionally, define abbreviations in `abbreviations.typ` and use them in your text.
-5. Optionally, add supplementary material in `appendices.typ` and store images, diagrams, or other files used in your paper in `assets/`.
-
-**For local projects**, generate the PDF from the project folder:
-
-```bash
-typst compile main.typ
-```
-
-This creates `main.pdf`. Always compile `main.typ`, not the other `.typ` files, as it is the entry point that assembles your document. To rebuild the PDF automatically whenever a source file changes, run `typst watch main.typ` instead. **In the web app**, the preview updates as you edit, and you can export the PDF directly.
-
-**Using Visual Studio Code:** Open the project folder via **File → Open Folder** and install the **Tinymist** extension. You can then edit your project's `.typ` files directly in VS Code, including `config.typ`, `content.typ`, `abbreviations.typ`, and `appendices.typ`.
-To export the complete document as a PDF, open `main.typ` and make sure it is the active file in the editor. Then open the Command Palette with `Ctrl+Shift+P` (Windows/Linux) or `Cmd+Shift+P` (macOS); alternatively, press `Ctrl+P` or `Cmd+P` and type `>`. Search for Typst commands such as `Typst: Export the Opened File as PDF` or `Typst: Preview opened File in Browser`(available commands depend on the installed extension).
-You can also use the integrated terminal (**Terminal → New Terminal**) to run `typst compile main.typ` or `typst watch main.typ` and open the generated PDF in a viewer.
-
-**Using Zotero (optional):** Manage your sources in Zotero and export them as **CSL JSON** (`references.json`, recommended) or **BibLaTeX** (`references.bib`). Zotero also supports BibTeX export, which is distinct from BibLaTeX; **Hayagriva YAML** requires conversion. Check the exported metadata and citation keys. See the [Bibliography Guide](docs/bibliography-guide.pdf) for details.
-
-The [Starter README](starter/README.md) provides a quick reference for day-to-day work; see the User Guides for detailed instructions.
-
-
-For a complete example, explore the [`demo/`](demo/) folder. It contains a sample academic paper that demonstrates the template's features and shows what a finished document can look like. See the [demo README](demo/README.md) for details.
-
-## Local installation from source (optional)
+## Local installation from source (recomended)
 
 For template development or a local installation, first obtain the source repository:
 
@@ -136,6 +98,44 @@ typst compile main.typ
 ```
 
 The installer prepares the `@local` import in the **installed starter copy**. It does not change the repository's starter or the `project.typ` files of existing papers. No manual import edit is required for newly initialized local projects. Administrator rights are normally not required. Edit and compile the local project using the same steps as in the [quick start](#quick-start-with-typst-universe-recommended).
+
+## Quick start with Typst Universe (pending publication)
+
+**In the Typst web app (without installation):** Open the [Typst web app](https://typst.app/), sign in, select **Start from template**, search for **iu-academic-template**, and create a project. Edit the project in your browser, view the live preview, and export the finished PDF.
+
+**With the local Typst CLI:** Once Typst is installed, create a paper using the published template:
+
+```bash
+typst init @preview/iu-academic-template:1.0.0 my-paper
+cd my-paper
+```
+
+Typst downloads the published package automatically. Open the new project folder in your editor. In either workflow:
+
+1. Enter your paper details and customize the formatting in `config.typ`.
+2. Write your chapters and main content in `content.typ`.
+3. Add or update sources in `references.json` (or use `references.bib` or `references.yaml` with the appropriate configuration).
+4. Optionally, define abbreviations in `abbreviations.typ` and use them in your text.
+5. Optionally, add supplementary material in `appendices.typ` and store images, diagrams, or other files used in your paper in `assets/`.
+
+**For local projects**, generate the PDF from the project folder:
+
+```bash
+typst compile main.typ
+```
+
+This creates `main.pdf`. Always compile `main.typ`, not the other `.typ` files, as it is the entry point that assembles your document. To rebuild the PDF automatically whenever a source file changes, run `typst watch main.typ` instead. **In the web app**, the preview updates as you edit, and you can export the PDF directly.
+
+**Using Visual Studio Code:** Open the project folder via **File → Open Folder** and install the **Tinymist** extension. You can then edit your project's `.typ` files directly in VS Code, including `config.typ`, `content.typ`, `abbreviations.typ`, and `appendices.typ`.
+To export the complete document as a PDF, open `main.typ` and make sure it is the active file in the editor. Then open the Command Palette with `Ctrl+Shift+P` (Windows/Linux) or `Cmd+Shift+P` (macOS); alternatively, press `Ctrl+P` or `Cmd+P` and type `>`. Search for Typst commands such as `Typst: Export the Opened File as PDF` or `Typst: Preview opened File in Browser`(available commands depend on the installed extension).
+You can also use the integrated terminal (**Terminal → New Terminal**) to run `typst compile main.typ` or `typst watch main.typ` and open the generated PDF in a viewer.
+
+**Using Zotero (optional):** Manage your sources in Zotero and export them as **CSL JSON** (`references.json`, recommended) or **BibLaTeX** (`references.bib`). Zotero also supports BibTeX export, which is distinct from BibLaTeX; **Hayagriva YAML** requires conversion. Check the exported metadata and citation keys. See the [Bibliography Guide](docs/bibliography-guide.pdf) for details.
+
+The [Starter README](starter/README.md) provides a quick reference for day-to-day work; see the User Guides for detailed instructions.
+
+
+For a complete example, explore the [`demo/`](demo/) folder. It contains a sample academic paper that demonstrates the template's features and shows what a finished document can look like. See the [demo README](demo/README.md) for details.
 
 ## How projects are organized
 
