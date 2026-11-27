@@ -54,46 +54,7 @@ typst --version
 
 Weitere Installationsmöglichkeiten findest du in der [offiziellen Typst-Installationsanleitung](https://typst.app/open-source/).
 
-## Schnellstart über Typst Universe (empfohlen)
-
-**In der Typst-Web-App (ohne Installation):** Öffne die [Typst-Web-App](https://typst.app/), melde dich an, wähle **Start from template**, suche nach **iu-academic-template** und erstelle ein neues Projekt. Bearbeite deine Arbeit im Browser, nutze die Live-Vorschau und exportiere das fertige PDF.
-
-**Mit der lokalen Typst-CLI:** Sobald Typst installiert ist, erstelle eine neue wissenschaftliche Arbeit mit dem veröffentlichten Template:
-
-```bash
-typst init @preview/iu-academic-template:1.0.0 my-paper
-cd my-paper
-```
-
-Typst lädt das veröffentlichte Paket automatisch herunter. Öffne den neuen Projektordner in deinem Editor. Unabhängig davon, ob du die Web-App oder die lokale CLI verwendest, kannst du wie folgt vorgehen:
-
-1. Trage deine Angaben ein und passe die Formatierung in `config.typ` an.
-2. Verfasse deine Kapitel und den Haupttext in `content.typ`.
-3. Ergänze oder aktualisiere Quellen in `references.json` (alternativ `references.bib` oder `references.yaml` mit entsprechender Konfiguration).
-4. Definiere bei Bedarf Abkürzungen in `abbreviations.typ` und verwende sie im Text.
-5. Ergänze bei Bedarf Anhänge in `appendices.typ` und speichere Bilder, Diagramme oder andere in deiner Arbeit verwendete Dateien im Ordner `assets/`.
-
-**Bei lokalen Projekten** erstellst du die PDF-Datei im Projektordner mit:
-
-```bash
-typst compile main.typ
-```
-
-Dadurch wird `main.pdf` erstellt. Kompiliere immer `main.typ` und nicht die anderen `.typ`-Dateien, da `main.typ` der Einstiegspunkt ist, der das gesamte Dokument zusammenstellt. Um die PDF-Datei bei Änderungen an den Quelldateien automatisch neu zu erstellen, verwende stattdessen `typst watch main.typ`. **In der Web-App** wird die Vorschau während der Bearbeitung aktualisiert; die PDF-Datei kannst du direkt exportieren.
-
-**Mit Visual Studio Code:** Öffne den Projektordner über **File → Open Folder** und installiere die Erweiterung **Tinymist**. Anschließend kannst du die `.typ`-Dateien deines Projekts direkt in VS Code bearbeiten, darunter `config.typ`, `content.typ`, `abbreviations.typ` und `appendices.typ`.
-
-Um das vollständige Dokument als PDF zu exportieren, öffne `main.typ` und stelle sicher, dass diese Datei im Editor aktiv ist. Öffne anschließend die Befehlspalette mit `Ctrl+Shift+P` (Windows/Linux) oder `Cmd+Shift+P` (macOS); alternativ kannst du `Ctrl+P` beziehungsweise `Cmd+P` drücken und `>` eingeben. Suche nach Typst-Befehlen wie `Typst: Export the Opened File as PDF` oder `Typst: Preview opened File in Browser` (die verfügbaren Befehle hängen von der installierten Erweiterung ab).
-
-Alternativ kannst du im integrierten Terminal (**Terminal → New Terminal**) `typst compile main.typ` oder `typst watch main.typ` ausführen und die erzeugte PDF-Datei in einem PDF-Viewer öffnen.
-
-**Mit Zotero (optional):** Verwalte deine Quellen in Zotero und exportiere sie als **CSL-JSON** (`references.json`, empfohlen) oder **BibLaTeX** (`references.bib`). Zotero unterstützt auch den Export als BibTeX, das sich von BibLaTeX unterscheidet; **Hayagriva-YAML** erfordert eine Konvertierung. Prüfe die exportierten Metadaten und Zitierkennungen. Weitere Informationen findest du im [Literaturleitfaden](docs/bibliography-guide.de.pdf).
-
-Die [Starter-README](starter/README.de.md) bietet eine Kurzanleitung für die tägliche Arbeit; ausführliche Erklärungen findest du in den Benutzerhandbüchern.
-
-Ein vollständiges Beispiel findest du im Ordner [`demo/`](demo/). Die dort enthaltene wissenschaftliche Musterarbeit demonstriert die Funktionen des Templates und zeigt, wie ein fertig formatiertes Dokument aussehen kann. Weitere Informationen findest du in der [Demo-README](demo/README.de.md).
-
-## Lokale Installation aus dem Quellcode (optional)
+## Lokale Installation aus dem Quellcode (empfohlen)
 
 Für die Entwicklung des Templates oder eine lokale Installation benötigst du zunächst das Quellrepository:
 
@@ -137,6 +98,45 @@ typst compile main.typ
 ```
 
 Der Installer bereitet den `@local`-Import in der **lokal installierten Starter-Kopie** vor. Er verändert weder die Starter-Dateien im Repository noch die `project.typ`-Dateien bereits bestehender Arbeiten. Bei neu initialisierten lokalen Projekten ist keine manuelle Anpassung des Imports erforderlich. Administratorrechte sind normalerweise nicht nötig. Zum Bearbeiten und Kompilieren gelten dieselben Schritte wie im [Schnellstart](#schnellstart-über-typst-universe-empfohlen).
+
+## Schnellstart über Typst Universe (ausstehende Veröffentlichung)
+
+**In der Typst-Web-App (ohne Installation):** Öffne die [Typst-Web-App](https://typst.app/), melde dich an, wähle **Start from template**, suche nach **iu-academic-template** und erstelle ein neues Projekt. Bearbeite deine Arbeit im Browser, nutze die Live-Vorschau und exportiere das fertige PDF.
+
+**Mit der lokalen Typst-CLI:** Sobald Typst installiert ist, erstelle eine neue wissenschaftliche Arbeit mit dem veröffentlichten Template:
+
+```bash
+typst init @preview/iu-academic-template:1.0.0 my-paper
+cd my-paper
+```
+
+Typst lädt das veröffentlichte Paket automatisch herunter. Öffne den neuen Projektordner in deinem Editor. Unabhängig davon, ob du die Web-App oder die lokale CLI verwendest, kannst du wie folgt vorgehen:
+
+1. Trage deine Angaben ein und passe die Formatierung in `config.typ` an.
+2. Verfasse deine Kapitel und den Haupttext in `content.typ`.
+3. Ergänze oder aktualisiere Quellen in `references.json` (alternativ `references.bib` oder `references.yaml` mit entsprechender Konfiguration).
+4. Definiere bei Bedarf Abkürzungen in `abbreviations.typ` und verwende sie im Text.
+5. Ergänze bei Bedarf Anhänge in `appendices.typ` und speichere Bilder, Diagramme oder andere in deiner Arbeit verwendete Dateien im Ordner `assets/`.
+
+**Bei lokalen Projekten** erstellst du die PDF-Datei im Projektordner mit:
+
+```bash
+typst compile main.typ
+```
+
+Dadurch wird `main.pdf` erstellt. Kompiliere immer `main.typ` und nicht die anderen `.typ`-Dateien, da `main.typ` der Einstiegspunkt ist, der das gesamte Dokument zusammenstellt. Um die PDF-Datei bei Änderungen an den Quelldateien automatisch neu zu erstellen, verwende stattdessen `typst watch main.typ`. **In der Web-App** wird die Vorschau während der Bearbeitung aktualisiert; die PDF-Datei kannst du direkt exportieren.
+
+**Mit Visual Studio Code:** Öffne den Projektordner über **File → Open Folder** und installiere die Erweiterung **Tinymist**. Anschließend kannst du die `.typ`-Dateien deines Projekts direkt in VS Code bearbeiten, darunter `config.typ`, `content.typ`, `abbreviations.typ` und `appendices.typ`.
+
+Um das vollständige Dokument als PDF zu exportieren, öffne `main.typ` und stelle sicher, dass diese Datei im Editor aktiv ist. Öffne anschließend die Befehlspalette mit `Ctrl+Shift+P` (Windows/Linux) oder `Cmd+Shift+P` (macOS); alternativ kannst du `Ctrl+P` beziehungsweise `Cmd+P` drücken und `>` eingeben. Suche nach Typst-Befehlen wie `Typst: Export the Opened File as PDF` oder `Typst: Preview opened File in Browser` (die verfügbaren Befehle hängen von der installierten Erweiterung ab).
+
+Alternativ kannst du im integrierten Terminal (**Terminal → New Terminal**) `typst compile main.typ` oder `typst watch main.typ` ausführen und die erzeugte PDF-Datei in einem PDF-Viewer öffnen.
+
+**Mit Zotero (optional):** Verwalte deine Quellen in Zotero und exportiere sie als **CSL-JSON** (`references.json`, empfohlen) oder **BibLaTeX** (`references.bib`). Zotero unterstützt auch den Export als BibTeX, das sich von BibLaTeX unterscheidet; **Hayagriva-YAML** erfordert eine Konvertierung. Prüfe die exportierten Metadaten und Zitierkennungen. Weitere Informationen findest du im [Literaturleitfaden](docs/bibliography-guide.de.pdf).
+
+Die [Starter-README](starter/README.de.md) bietet eine Kurzanleitung für die tägliche Arbeit; ausführliche Erklärungen findest du in den Benutzerhandbüchern.
+
+Ein vollständiges Beispiel findest du im Ordner [`demo/`](demo/). Die dort enthaltene wissenschaftliche Musterarbeit demonstriert die Funktionen des Templates und zeigt, wie ein fertig formatiertes Dokument aussehen kann. Weitere Informationen findest du in der [Demo-README](demo/README.de.md).
 
 ## Projektaufbau
 
