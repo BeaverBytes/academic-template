@@ -39,7 +39,10 @@ Beim Wechsel der Zitations-Engine müssen die betroffenen Zitieraufrufe gegebene
 
 ## Herkunft und Grenzen der Inhalte
 
-- Die beiden wörtlichen Zitate (kurz und lang) stammen aus dem englischen Benutzerhandbuch **Version 0.5** (`user-guide.typ`) des ursprünglich bereitgestellten Projektarchivs. Das Handbuch wird als **technische Primärdokumentation** zitiert, nicht als unabhängiger Beleg für die Qualität des Templates.
+- Die beiden wörtlichen Zitate (kurz und lang) stammen aus dem englischen
+  Benutzerhandbuch zur Paketversion **1.0.0** (`docs/user-guide.typ`).
+  Das Handbuch wird als **technische Primärdokumentation** zitiert,
+  nicht als unabhängiger Beleg für die Qualität des Templates.
 - Das Workflow-Diagramm ist eine selbst erstellte **konzeptionelle Darstellung**. Zotero wird als mögliches Literaturverwaltungsprogramm genannt. Daraus lässt sich keine automatische Integration zwischen Zotero und dem Template ableiten.
 - Der Vergleich der Bibliografie-Engines und Dateiformate beschreibt die unterstützten Konfigurationen. Er bedeutet nicht, dass sämtliche erweiterten Zitierfunktionen in allen Betriebsarten identisch verfügbar sind.
 - Die Demo enthält keine erfundenen Forschungsergebnisse und behauptet keine Validierungsresultate aus nicht durchgeführten Prüfungen.

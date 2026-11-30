@@ -74,7 +74,6 @@
     ),
     [Elements of a scientific table],
     border-style: "all",
-    note: [Narrow table illustrating caption and note alignment.],
     label: <demo-app-tab-layout>,
   )
 
@@ -93,7 +92,6 @@
       ],
     ),
     title: [Content and reference],
-    note: [Simplified example of a document reference.],
     label: <demo-app-fig-layout>,
   )
 ]
