@@ -1,6 +1,6 @@
 # Kompakte Typst-Demo (englischsprachig)
 
-Diese Demo ist eine **eigenständige wissenschaftliche Musterarbeit**, die über `project.typ` das lokal installierte Paket `@local/iu-academic-template:1.0.0` verwendet.
+Diese Demo ist eine **eigenständige wissenschaftliche Musterarbeit**, die über `project.typ` das lokal installierte Paket `@local/academic-iu:1.0.0` verwendet.
 
 Sie enthält **vier Hauptkapitel**, jeweils zwei Unterkapitel in Kapitel 2 und 3 sowie **zwei Hauptanhänge (A und B) und einen Unteranhang (A1)**.
 

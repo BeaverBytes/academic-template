@@ -171,7 +171,7 @@ zu deiner Arbeitsweise passt.
 
 #strong[Im Typst-Webeditor:] Melde dich auf
 #doc-link("https://typst.app/")[typst.app] an, wähle *Start from template*,
-suche nach `iu-academic-template` und erstelle ein Projekt. Du kannst
+suche nach `academic-iu` und erstelle ein Projekt. Du kannst
 die Dateien direkt im Browser bearbeiten, die Live-Vorschau nutzen
 und das fertige PDF exportieren. Voraussetzung ist, dass das Template
 auf Typst Universe verfügbar ist.
@@ -182,7 +182,7 @@ die neue Arbeit angelegt werden soll. Sobald das Paket auf Typst
 Universe veröffentlicht ist, führe Folgendes aus:
 
 ```bash
-typst init @preview/iu-academic-template:1.0.0 my-paper
+typst init @preview/academic-iu:1.0.0 my-paper
 cd my-paper
 typst compile main.typ
 ```
@@ -193,7 +193,7 @@ Paket anhand der README-Anleitung des Repositories. Verwende dazu
 Windows. Anschließend legst du die Arbeit so an:
 
 ```bash
-typst init @local/iu-academic-template:1.0.0 my-paper
+typst init @local/academic-iu:1.0.0 my-paper
 cd my-paper
 typst compile main.typ
 ```
@@ -1640,13 +1640,13 @@ Template verwenden. Öffne für eine weitere Arbeit ein Terminal im
 gewünschten übergeordneten Ordner und führe den passenden Befehl aus:
 
 ```bash
-typst init @preview/iu-academic-template:1.0.0 another-paper
+typst init @preview/academic-iu:1.0.0 another-paper
 ```
 
 Bei einem lokal installierten Paket lautet der Befehl:
 
 ```bash
-typst init @local/iu-academic-template:1.0.0 another-paper
+typst init @local/academic-iu:1.0.0 another-paper
 ```
 
 Beide Befehle erzeugen einen neuen Ordner `another-paper`. Für

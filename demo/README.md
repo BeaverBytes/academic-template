@@ -1,7 +1,7 @@
 # Compact Typst demonstration (English)
 
 The demo is an **independent sample academic paper**, using the installed
-`@local/academic-template:1.0.0` package via `project.typ`.
+`@local/academic-iu:1.0.0` package via `project.typ`.
 It contains **four chapters**, two subsections in Chapter 2, two in Chapter 3,
 **two main appendices and one appendix subsection (A1)**. The text explains
 citations, footnotes, abbreviations, diagrams, tables, and cross-references

@@ -102,7 +102,7 @@
 
 #note[
   This guide documents the independent Typst package
-  `iu-academic-template`. It is not an official publication of
+  `academic-iu`. It is not an official publication of
   IU International University of Applied Sciences. Always follow
   the citation, formatting and assessment requirements that apply
   to your academic work.

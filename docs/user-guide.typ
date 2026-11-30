@@ -168,7 +168,7 @@ Typst CLI. Choose whichever option suits you.
 
 #strong[In the Typst web app:] Sign in at
 #doc-link("https://typst.app/")[typst.app], select *Start from template*,
-search for `iu-academic-template`, and create a project. You can edit
+search for `academic-iu`, and create a project. You can edit
 the files, view the live preview, and export your PDF directly in the
 browser. This option requires the template to be available on Typst
 Universe.
@@ -178,7 +178,7 @@ Universe.
 your paper. Once the package is published on Typst Universe, run:
 
 ```bash
-typst init @preview/iu-academic-template:1.0.0 my-paper
+typst init @preview/academic-iu:1.0.0 my-paper
 cd my-paper
 typst compile main.typ
 ```
@@ -188,7 +188,7 @@ to install the source package first. Use `install.sh` on Linux or macOS,
 or `install.ps1` on Windows. Then initialize your paper with:
 
 ```bash
-typst init @local/iu-academic-template:1.0.0 my-paper
+typst init @local/academic-iu:1.0.0 my-paper
 cd my-paper
 typst compile main.typ
 ```
@@ -1542,13 +1542,13 @@ in the folder where you want to create it and use the appropriate
 command:
 
 ```bash
-typst init @preview/iu-academic-template:1.0.0 another-paper
+typst init @preview/academic-iu:1.0.0 another-paper
 ```
 
 For a locally installed package, use:
 
 ```bash
-typst init @local/iu-academic-template:1.0.0 another-paper
+typst init @local/academic-iu:1.0.0 another-paper
 ```
 
 Both commands create a new `another-paper` folder. The `@preview`

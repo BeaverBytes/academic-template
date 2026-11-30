@@ -102,7 +102,7 @@
 
 #note[
   Dieser Literaturleitfaden dokumentiert das unabhängige Typst-Paket
-  `iu-academic-template`. Er ist keine Veröffentlichung der IU
+  `academic-iu`. Er ist keine Veröffentlichung der IU
   Internationalen Hochschule. Für wissenschaftliche Arbeiten sind
   die jeweils geltenden Zitier- und Gestaltungsrichtlinien sowie die
   konkreten Prüfungsvorgaben maßgeblich.
