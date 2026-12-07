@@ -123,7 +123,7 @@
       justify: justify,
       leading: line-leading,
       first-line-indent: 0pt,
-      spacing: paragraph-spacing,
+      spacing: line-leading + paragraph-spacing,
     )
 
 
