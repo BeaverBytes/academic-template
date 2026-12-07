@@ -6,7 +6,7 @@ Eine modulare [Typst](https://typst.app/)-Vorlage für wissenschaftliche Arbeite
 
 > **Inoffizielles Projekt.** Academic Template wurde unabhängig entwickelt und wird weder von der IU Internationalen Hochschule herausgegeben noch von ihr unterstützt oder gepflegt. Prüfe vor jeder Abgabe die aktuellen Vorgaben deines Kurses und deiner Prüfungsleistung.
 
-**Paketversion:** `1.0.0`
+**Paketversion:** `1.0.1`
 **Bezug:** Typst Universe (`@preview`); alternativ ist eine lokale Installation aus dem Quellcode möglich.
 
 ## Was bietet das Template?
@@ -92,7 +92,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 **Nach Abschluss der lokalen Installation** initialisierst du eine neue Arbeit (in dem Verzeichnis, in dem sie erstellt werden soll):
 
 ```bash
-typst init @local/academic-iu:1.0.0 my-paper-local
+typst init @local/academic-iu:1.0.1 my-paper-local
 cd my-paper-local
 typst compile main.typ
 ```
@@ -106,7 +106,7 @@ Der Installer bereitet den `@local`-Import in der **lokal installierten Starter-
 **Mit der lokalen Typst-CLI:** Sobald Typst installiert ist, erstelle eine neue wissenschaftliche Arbeit mit dem veröffentlichten Template:
 
 ```bash
-typst init @preview/academic-iu:1.0.0 my-paper
+typst init @preview/academic-iu:1.0.1 my-paper
 cd my-paper
 ```
 

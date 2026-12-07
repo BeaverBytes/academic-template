@@ -1,6 +1,6 @@
 [package]
 name = "academic-iu"
-version = "1.0.0"
+version = "1.0.1"
 entrypoint = "template/lib.typ"
 authors = ["BeaverBytes"]
 license = "MIT AND MIT-0 AND CC-BY-SA-3.0"

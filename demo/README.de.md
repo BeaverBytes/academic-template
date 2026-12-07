@@ -1,6 +1,6 @@
 # Kompakte Typst-Demo (englischsprachig)
 
-Diese Demo ist eine **eigenständige wissenschaftliche Musterarbeit**, die über `project.typ` das lokal installierte Paket `@local/academic-iu:1.0.0` verwendet.
+Diese Demo ist eine **eigenständige wissenschaftliche Musterarbeit**, die über `project.typ` das lokal installierte Paket `@local/academic-iu:1.0.1` verwendet.
 
 Sie enthält **vier Hauptkapitel**, jeweils zwei Unterkapitel in Kapitel 2 und 3 sowie **zwei Hauptanhänge (A und B) und einen Unteranhang (A1)**.
 
@@ -40,7 +40,7 @@ Beim Wechsel der Zitations-Engine müssen die betroffenen Zitieraufrufe gegebene
 ## Herkunft und Grenzen der Inhalte
 
 - Die beiden wörtlichen Zitate (kurz und lang) stammen aus dem englischen
-  Benutzerhandbuch zur Paketversion **1.0.0** (`docs/user-guide.typ`).
+  Benutzerhandbuch zur Paketversion **1.0.1** (`docs/user-guide.typ`).
   Das Handbuch wird als **technische Primärdokumentation** zitiert,
   nicht als unabhängiger Beleg für die Qualität des Templates.
 - Das Workflow-Diagramm ist eine selbst erstellte **konzeptionelle Darstellung**. Zotero wird als mögliches Literaturverwaltungsprogramm genannt. Daraus lässt sich keine automatische Integration zwischen Zotero und dem Template ableiten.

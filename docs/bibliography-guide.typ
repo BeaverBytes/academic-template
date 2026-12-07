@@ -43,7 +43,7 @@
     subtitle: [
       CSL-JSON · BibLaTeX · Hayagriva
       #linebreak()
-      English | Version 1.0.0
+      English | Version 1.0.1
     ],
     author: "BeaverBytes",
     student-id: none,
@@ -3075,4 +3075,4 @@ text from a source you have consulted and add a citation.
 
 #line(length: 100%, stroke: 0.5pt)
 #emph[Academic Template · Bibliography Guide · English edition ·
-Package version 1.0.0]
+Package version 1.0.1]
