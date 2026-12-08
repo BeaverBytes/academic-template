@@ -877,7 +877,11 @@ Dictionaries auf oberster Ebene in `config.typ`. Sie gehören
 #strong[nicht] in `formatting.page-numbering`:
 
 ```typst
-table-of-contents: (enabled: true, depth: 3),
+table-of-contents: (
+  enabled: true,
+  depth: 3,
+  include-appendices: false,
+),
 list-of-figures: (enabled: "auto"),
 list-of-tables: (enabled: "auto"),
 abbreviation-list: (enabled: true),
@@ -893,9 +897,12 @@ list-of-appendices: (enabled: "auto"),
   [`table-of-contents`],
   [`true`, `false`],
   [Blendet das Inhaltsverzeichnis ein oder aus. `depth` ist eine
-  positive ganze Zahl und legt die tiefste angezeigte Überschriftenebene
-  fest: `1` zeigt nur Kapitel, `2` zusätzlich Abschnitte und `3` auch
-  Unterabschnitte.],
+  positive ganze Zahl und legt die tiefste angezeigte
+  Überschriftenebene fest: `1` zeigt nur Kapitel,
+  `2` zusätzlich Abschnitte und `3` auch Unterabschnitte.
+  Mit `include-appendices: true` werden Hauptanhänge,
+  aber keine Unteranhänge aufgenommen.
+  Der Standardwert ist `false`.],
   [`list-of-figures`],
   [`true`, `false`, `"auto"`],
   [Mit `true` erscheint das Verzeichnis ab einer geeigneten
@@ -1630,6 +1637,15 @@ Die entsprechende Einstellung heißt `list-of-appendices.enabled`.
 Mit `"auto"` erscheint das Verzeichnis ab #strong[zwei Hauptanhängen].
 Unterabschnitte zählen dabei nicht mit. Mit `true` wird es bereits
 ab einem Hauptanhang angezeigt, mit `false` vollständig ausgeblendet.
+
+Hauptanhänge können zusätzlich im Inhaltsverzeichnis erscheinen.
+Aktiviere dazu `table-of-contents.include-appendices` mit `true`.
+Unteranhänge werden nicht aufgenommen.
+
+Diese Einstellung ist unabhängig von
+`list-of-appendices.enabled`. Fehlt die Einstellung oder
+ist sie auf `false` gesetzt, werden Hauptanhänge nicht
+im Inhaltsverzeichnis aufgeführt.
 #pagebreak(weak: true)
 = Arbeiten speichern, aktualisieren und wiederverwenden
 <save-update-and-reuse-your-work>

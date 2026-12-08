@@ -40,7 +40,7 @@
 }
 
 
-#let _render-heading(title, number, level, label, language) = {
+#let _render-heading(title,number,level,label,language,include-in-toc: false) = {
   let prefix = _appendix-label(language)
 
   // Use the appendix number for native cross-references.
@@ -48,7 +48,8 @@
     level: level,
     numbering: (..numbers) => number,
     supplement: [#prefix],
-    outlined: false,
+    outlined: include-in-toc and level == 1,
+    bookmarked: false,
   )[#prefix #number: #title]
 
   // Attach the optional reference label.
@@ -103,6 +104,7 @@
   language: none,
   intro: none,
   numbering-pattern: none,
+  include-in-toc: false,
 ) = {
   assert(
     type(numbering-pattern) == str,
@@ -135,7 +137,7 @@
 
       [
         #_register-entry(1, number, title)
-        #_render-heading(title, number, 1, label, language)
+        #_render-heading(title, number, 1, label, language, include-in-toc: include-in-toc)
       ]
     }
 

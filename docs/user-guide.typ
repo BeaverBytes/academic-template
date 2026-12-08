@@ -828,7 +828,11 @@ The list settings are separate top-level dictionaries in `config.typ`,
 #strong[not] members of `formatting.page-numbering`:
 
 ```typst
-table-of-contents: (enabled: true, depth: 3),
+table-of-contents: (
+  enabled: true,
+  depth: 3,
+  include-appendices: false,
+),
 list-of-figures: (enabled: "auto"),
 list-of-tables: (enabled: "auto"),
 abbreviation-list: (enabled: true),
@@ -844,8 +848,11 @@ list-of-appendices: (enabled: "auto"),
   [`table-of-contents`],
   [`true`, `false`],
   [Show or hide the table of contents. `depth` must be a positive
-  integer and controls the deepest heading level shown. `1` shows chapters
-  only, `2` also includes sections, and `3` includes subsections.],
+  integer and controls the deepest heading level shown:
+  `1` shows chapters only, `2` also includes sections,
+  and `3` includes subsections.
+  Set `include-appendices: true` to include main appendices,
+  but not their subsections. Defaults to `false`.],
   [`list-of-figures`],
   [`true`, `false`, `"auto"`],
   [`true` shows the list when at least one eligible figure exists.
@@ -1532,6 +1539,14 @@ The appendix list is controlled by `list-of-appendices.enabled` in
 least two #strong[main appendices]. Sections within an appendix do not
 count toward that threshold. Set `enabled: true` to show the list when
 at least one main appendix exists, or `enabled: false` to hide it.
+
+Main appendices can also appear in the table of contents.
+Set `table-of-contents.include-appendices` to `true`
+to enable this behavior. Appendix subsections are excluded.
+
+This setting is independent of `list-of-appendices.enabled`.
+If omitted or set to `false`, main appendices are not included
+in the table of contents.
 
 = Save, update, and reuse your work
 <save-update-and-reuse-your-work>

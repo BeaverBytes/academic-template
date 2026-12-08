@@ -119,6 +119,22 @@
      * Collect all outlined headings up to the configured
      * maximum depth.
      */
+    #show outline.entry: it => {
+      let appendix-prefix = if language == "de" {
+        [Anhang]
+      } else {
+        [Appendix]
+      }
+
+      if it.element.supplement == appendix-prefix {
+        link(
+          it.element.location(),
+          it.indented(none, it.inner()),
+        )
+      } else {
+        it
+      }
+    }
 
     #outline(
       title: title,

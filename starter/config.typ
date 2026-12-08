@@ -111,6 +111,7 @@
   table-of-contents: (
     enabled: true,
     depth: 3,
+    include-appendices: false,
   ),
 
   list-of-figures: (

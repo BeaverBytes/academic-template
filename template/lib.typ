@@ -309,6 +309,11 @@
         type(depth) == int and depth >= 1,
         message: "table-of-contents.depth must be a positive integer.",
       )
+
+      assert(
+        type(settings.at("include-appendices", default: false)) == bool,
+        message: "table-of-contents.include-appendices must be a boolean."
+      )
     }
   }
 
@@ -600,6 +605,10 @@
     insert-appendix: appendices.insert-appendix.with(
       language: language,
       numbering-pattern: appendix-numbering,
+      include-in-toc: config.at("table-of-contents").at(
+        "include-appendices",
+        default: false,
+      ),
     ),
 
     insert-appendix-section: appendices.insert-appendix-section.with(
